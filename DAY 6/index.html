@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student Details</legend>
+          
+            <!--Full Name-->
+
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+            <!--Email-->
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        
+         
+        <!-- Password -->
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"required><br><br>
+        
+       </fieldset>
+
+       <fieldset>
+        <legend>Additional Information</legend>
+            <!-- Date of Birth -->
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+   
+            <!--Gender-->
+    
+            <label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+            <br><br>
+       </fieldset>
+       <br> 
+            <!--Course Selection--> 
+
+            <label for="course">Choose a Course:</label>
+            <select id="course" name="course">
+                <option value="select">select</option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+            </select>
+            <br>
+
+            <!--Interest Selection-->
+
+            <p>Areas of Interest:</p>
+            <input type="checkbox" id="webdev" name="interest" value="webdev">
+            <label for="webdev">Web Development</label><br>
+            <input type="checkbox" id="datasci" name="interest" value="datasci">
+            <label for="datasci">Data Science</label><br>
+            <input type="checkbox" id="ai" name="interest" value="ai">
+            <label for="ai">Artificial Intelligence</label><br><br>
+            <br>
+            <!--Message Box-->
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+            <!-- Submit Button -->
+            <button type="submit" value="Register">Register</button>
+            <button type="reset" value="Reset">Reset</button>
+
+
+    </form>
+    
+</body>
+</html>
